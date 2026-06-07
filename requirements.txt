@@ -1,0 +1,6 @@
+# Thư viện chính — kèm Playwright để điều khiển trình duyệt (CLI / agent).
+# Sau khi cài, nhớ chạy: playwright install chromium
+notebooklm-py[browser]>=0.7.1
+
+# Tiện ích nạp biến môi trường từ file .env trong các script mẫu.
+python-dotenv>=1.0.0

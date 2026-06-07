@@ -1,0 +1,30 @@
+# Môi trường ảo
+.venv/
+venv/
+env/
+
+# Biến môi trường / bí mật
+.env
+
+# Phiên đăng nhập notebooklm-py (KHÔNG commit — chứa thông tin xác thực)
+.notebooklm/
+*.storage.json
+storage_state.json
+
+# Artifact tải về
+output/
+*.mp3
+*.mp4
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
