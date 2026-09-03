@@ -28,3 +28,9 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+
+# MoneyPrinterTurbo — repo gốc do setup.sh clone về, không vendor vào đây
+# (resource/fonts + resource/songs riêng đã >190 MB)
+moneyprinterturbo/app/
+moneyprinterturbo/**/config.toml
+moneyprinterturbo/**/storage/
